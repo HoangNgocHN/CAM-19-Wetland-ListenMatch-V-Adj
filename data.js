@@ -1,8 +1,8 @@
 /**
  * ===================================================
  *  DATA.JS - Vocabulary Data for Listen & Match Game
- *  Unit 9: Social Issues - Grade 11 - NOUNS
- *  Source: Part A - NOUNS (14 words)
+ *  CAM 19 - Test 3.2: The global importance of wetlands
+ *  Source: Part A - V / Adj (11 words)
  * ===================================================
  *  Mỗi object chứa:
  *    - id:    định danh duy nhất (dùng để check đáp án)
@@ -12,18 +12,15 @@
  */
 
 const vocabData = [
-    { id: 1,  word: "anxiety",          audio: "audio/anxiety.mp3" },
-    { id: 2,  word: "bullying",         audio: "audio/bullying.mp3" },
-    { id: 3,  word: "cyberbullying",    audio: "audio/cyberbullying.mp3" },
-    { id: 4,  word: "depression",       audio: "audio/depression.mp3" },
-    { id: 5,  word: "main source",      audio: "audio/main%20source.mp3" },
-    { id: 6,  word: "major problem",    audio: "audio/major%20problem.mp3" },
-    { id: 7,  word: "peers",            audio: "audio/peers.mp3" },
-    { id: 8,  word: "poverty",          audio: "audio/poverty.mp3" },
-    { id: 9,  word: "research centre",  audio: "audio/research%20centre.mp3" },
-    { id: 10, word: "social groups",    audio: "audio/social%20groups.mp3" },
-    { id: 11, word: "social pressure",  audio: "audio/social%20pressure.mp3" },
-    { id: 12, word: "social problems",  audio: "audio/social%20problems.mp3" },
-    { id: 13, word: "survey",           audio: "audio/survey.mp3" },
-    { id: 14, word: "victims",          audio: "audio/victims.mp3" }
+    { id: 1,  word: "agricultural",  audio: "audio/agricultural.mp3" },
+    { id: 2,  word: "commercial",    audio: "audio/commercial.mp3" },
+    { id: 3,  word: "complex",       audio: "audio/complex.mp3" },
+    { id: 4,  word: "convert",       audio: "audio/convert.mp3" },
+    { id: 5,  word: "cover",         audio: "audio/cover.mp3" },
+    { id: 6,  word: "destroy",       audio: "audio/destroy.mp3" },
+    { id: 7,  word: "disappear",     audio: "audio/disappear.mp3" },
+    { id: 8,  word: "industrial",    audio: "audio/industrial.mp3" },
+    { id: 9,  word: "present",       audio: "audio/present.mp3" },
+    { id: 10, word: "remain",        audio: "audio/remain.mp3" },
+    { id: 11, word: "unique",        audio: "audio/unique.mp3" }
 ];
